@@ -1,5 +1,4 @@
 # SupportDesk AI Agent
-*(was: SupportDesk Agentic RAG)*
 
 ## What it does
 Answers a customer's question. It looks in the FAQ docs or the order database, or hands the question to a human when it is not sure.
